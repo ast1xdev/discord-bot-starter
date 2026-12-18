@@ -1,0 +1,15 @@
+{
+  "name": "discord-bot-starter",
+  "version": "1.0.0",
+  "description": "Clean Discord bot template with slash commands (discord.js v14)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
